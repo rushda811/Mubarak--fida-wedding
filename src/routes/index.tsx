@@ -37,11 +37,11 @@ head: () => ({
     },
     {
       property: "og:url",
-      content: "https:// Mubarak-Fida -wedding.vercel.app/",
+      content: "https://mubarak-fida-wedding.vercel.app/",
     },
     {
       property: "og:image",
-      content: "https:// Mubarak-Fida -wedding.vercel.app/wedding-preview.png",
+      content: "https://mubarak-fida-wedding.vercel.app/wedding-preview.webp",
     },
     {
       property: "og:image:width",
@@ -65,7 +65,7 @@ head: () => ({
     },
     {
       name: "twitter:image",
-      content: "https:// Mubarak-Fida -wedding.vercel.app/wedding-preview.png",
+      content: "https://mubarak-fida-wedding.vercel.app/wedding-preview.webp",
     },
   ],
 }),
