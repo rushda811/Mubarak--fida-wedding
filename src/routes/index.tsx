@@ -385,11 +385,11 @@ return (
 
 {/* Names below the envelope */}
 <div className="mt-16 text-center">
-  <h1 className="font-script text-5xl text-[#B88632] sm:text-7xl">
+  <h1 className="font-script text-5xl text-[#713B55] sm:text-7xl">
     Mubarak
   </h1>
-  <p className="my-2 font-script text-4xl text-[#B88632]">&amp;</p>
-  <h2 className="font-script text-5xl text-[#B88632] sm:text-7xl">
+  <p className="my-2 font-script text-4xl text-[#713B55]">&amp;</p>
+  <h2 className="font-script text-5xl text-[#713B55] sm:text-7xl">
     Fida
   </h2>
   <p className="mt-5 text-xl font-bold tracking-[0.35em] text-cocoa sm:text-2xl">
