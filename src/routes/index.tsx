@@ -9,7 +9,7 @@ import song from "@/assets/wedding-music.mp3";
 import envelopeBackground from "@/assets/envelope-background.webp";
 import envelopeCover from "@/assets/envelope-cover.webp";
 import stringDecoration from "@/assets/string-decoration.webp";
-import weddingPhoto from "@/assets/wedding-photo.png";
+import weddingPhoto from "@/assets/couple-photo.png";
 export const Route = createFileRoute("/")({
 head: () => ({
   meta: [
