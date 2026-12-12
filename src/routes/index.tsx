@@ -450,8 +450,7 @@ return (
       {/* Islamic Quote */}
       <div className="mx-auto mt-10 max-w-lg px-2 sm:mt-12">
         <p
-          className="font-serif text-2xl leading-[2] text-gold-deep sm:text-3xl sm:leading-[2.1]"
-          dir="rtl"
+className="font-arabic text-2xl font-bold leading-[2] text-[#B88632] sm:text-3xl sm:leading-[2.1]"          dir="rtl"
         >
           وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ
           أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا
@@ -576,8 +575,7 @@ return (
       <Section>
         <Card className="px-20 py-20 sm:px-28 sm:py-28">
           <Flowers left={flower2b} right={flower8} />
-          <p className="font-arabic text-2xl leading-loose text-cocoa sm:text-3xl" dir="rtl">
-            بَارَكَ اللهُ لَكُماَ وَبَارَكَ عَلَيْكُماَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ
+<p className="font-arabic text-2xl font-extrabold leading-loose text-[#B88632] sm:text-3xl" dir="rtl">            بَارَكَ اللهُ لَكُماَ وَبَارَكَ عَلَيْكُماَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ
           </p>
           <Divider />
           <p className="italic text-lg text-cocoa">"May Allah bless you both, shower His blessings upon you, and unite you in goodness."</p>
