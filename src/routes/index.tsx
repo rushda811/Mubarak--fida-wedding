@@ -95,16 +95,16 @@ function Card({ children, className = "" }: { children: ReactNode; className?: s
 }
 
 const Label = ({ children }: { children: ReactNode }) => (
-  <p className="mb-6 text-xs font-semibold tracking-[0.4em] text-gold">{children}</p>
+  <p className="mb-6 text-m font-semibold tracking-[0.4em] text-gold">{children}</p>
 );
 const Divider = () => <div className="mx-auto my-6 h-px w-24 bg-gold/60" />;
 
 function DateBlock({ time }: { time: string }) {
   return (
     <div className="mt-4 flex items-center justify-center gap-5 text-cocoa">
-      <div className="text-right text-sm tracking-[0.2em]"><div>AT {time}</div><div>SUNDAY</div></div>
+      <div className="text-right text-base tracking-[0.2em]"><div>AT {time}</div><div>SUNDAY</div></div>
       <div className="border-x border-gold/60 px-5 font-serif text-5xl">20</div>
-      <div className="text-left text-sm tracking-[0.2em]"><div>DECEMBER</div><div>2026</div></div>
+      <div className="text-left text-base tracking-[0.2em]"><div>DECEMBER</div><div>2026</div></div>
     </div>
   );
 }
@@ -115,7 +115,7 @@ function Envelope({ onOpen, closing }: { onOpen: () => void; closing: boolean })
       <button onClick={onOpen} className="group relative w-full max-w-sm rise">
         <Card className="opening-card py-16 transition-transform duration-500 group-hover:-translate-y-1">
           <Flowers left={flower2} right={flower2b} />
-          <p className="text-xs font-semibold tracking-[0.4em] text-cocoa">TOGETHER WITH THEIR FAMILIES</p>
+          <p className="text-m font-semibold tracking-[0.4em] text-cocoa">TOGETHER WITH THEIR FAMILIES</p>
 <h1 className="my-6 font-script text-6xl gold-foil">
   Mubarak
   <span className="block my-2 text-3xl">&amp;</span>
@@ -125,7 +125,7 @@ function Envelope({ onOpen, closing }: { onOpen: () => void; closing: boolean })
 </p>
           <Divider />
           <p className="font-serif text-xl font-medium italic text-cocoa">Cordially Invites</p>
-          <p className="mt-8 animate-pulse text-sm font-semibold tracking-[0.3em] text-cocoa">TAP TO OPEN</p>
+          <p className="mt-8 animate-pulse text-base font-semibold tracking-[0.3em] text-cocoa">TAP TO OPEN</p>
         </Card>
       </button>
     </div>
@@ -178,7 +178,7 @@ function Countdown() {
                 {now === null ? "--" : String(value).padStart(2, "0")}
               </span>
 
-              <span className="mt-3 text-[8px] font-bold tracking-[0.12em] text-[#e8d5a5] sm:text-xs sm:tracking-[0.2em]">
+              <span className="mt-3 text-[8px] font-bold tracking-[0.12em] text-[#e8d5a5] sm:text-m sm:tracking-[0.2em]">
                 {label}
               </span>
             </div>
@@ -220,7 +220,7 @@ function Calendar() {
 
       <div className="grid grid-cols-7 gap-y-3 text-base text-cream">
         {["S", "M", "T", "W", "T", "F", "S"].map((d, i) => (
-          <div key={i} className="text-sm font-semibold text-champagne">
+          <div key={i} className="text-base font-semibold text-champagne">
             {d}
           </div>
         ))}
@@ -442,10 +442,10 @@ className="font-arabic text-2xl font-bold leading-[2] text-[#B88632] sm:text-3xl
       </h3>
 
       <div className="mt-2 font-serif">
-        <p className="text-xs uppercase tracking-[0.2em] text-gold-deep">
+        <p className="text-m uppercase tracking-[0.2em] text-gold-deep">
           Daughter of
         </p>
-        <p className="mt-1 text-sm sm:text-base">
+        <p className="mt-1 text-base sm:text-base">
           Mujeeb & Riyasa
         </p>
       </div>
@@ -461,10 +461,10 @@ className="font-arabic text-2xl font-bold leading-[2] text-[#B88632] sm:text-3xl
       </h3>
 
       <div className="mt-2 font-serif">
-        <p className="text-xs uppercase tracking-[0.2em] text-gold-deep">
+        <p className="text-m uppercase tracking-[0.2em] text-gold-deep">
           Son of
         </p>
-        <p className="mt-1 text-sm sm:text-base">
+        <p className="mt-1 text-base sm:text-base">
           Moosakutty & Ummu Salma
         </p>
       </div>
@@ -473,7 +473,7 @@ className="font-arabic text-2xl font-bold leading-[2] text-[#B88632] sm:text-3xl
 
       {/* Venue and Date */}
       <div className="mt-6 text-center">
-        <p className="font-serif text-xs font-semibold tracking-[0.35em] text-gold-deep sm:text-base">
+        <p className="font-serif text-m font-semibold tracking-[0.35em] text-gold-deep sm:text-base">
           WEDDING CEREMONY
         </p>
 
@@ -531,7 +531,7 @@ className="font-arabic text-2xl font-bold leading-[2] text-[#B88632] sm:text-3xl
       href={MAPS}
       target="_blank"
       rel="noopener noreferrer"
-      className="mt-6 inline-flex items-center gap-3 rounded-full border border-gold bg-cocoa px-9 py-4 text-sm font-bold tracking-[0.2em] text-cream shadow-lg transition hover:scale-105"
+      className="mt-6 inline-flex items-center gap-3 rounded-full border border-gold bg-cocoa px-9 py-4 text-base font-bold tracking-[0.2em] text-cream shadow-lg transition hover:scale-105"
     >
       OPEN IN GOOGLE MAPS
     </a>
@@ -557,7 +557,7 @@ className="font-arabic text-2xl font-bold leading-[2] text-[#B88632] sm:text-3xl
         <div className="mx-auto h-px w-48 rule-gold sm:w-72" />
 
         <div className="mt-10 flex flex-col items-center px-5 text-center">
-          <span className="font-serif text-xs font-bold uppercase tracking-[0.28em] text-gold-deep sm:text-sm">
+          <span className="font-serif text-m font-bold uppercase tracking-[0.28em] text-gold-deep sm:text-base">
             Crafted by
           </span>
 
@@ -570,7 +570,7 @@ className="font-arabic text-2xl font-bold leading-[2] text-[#B88632] sm:text-3xl
             Aurelle Vows
           </span>
 
-          <span className="mt-3 font-serif text-xs font-semibold uppercase tracking-[0.2em] text-ink/80 sm:text-sm">
+          <span className="mt-3 font-serif text-s font-semibold uppercase tracking-[0.2em] text-ink/80 sm:text-base">
             Bespoke Wedding Invitations
           </span>
         </div>
