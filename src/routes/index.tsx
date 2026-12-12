@@ -72,7 +72,7 @@ head: () => ({
   component: Index,
 });
 
-const WEDDING = new Date("2026-12-31T11:00:00+05:30");const MAPS = "https://maps.app.goo.gl/Tv9TN5FMH2zfWFrE9";
+const WEDDING = new Date("2026-12-31T11:00:00+05:30");const MAPS = "https://maps.app.goo.gl/2xdKCaMucqsvwuPA6";
 
 function Flowers({ left, right, faded }: { left: string; right: string; faded?: boolean }) {
   const o = faded ? "opacity-80" : "opacity-100";
