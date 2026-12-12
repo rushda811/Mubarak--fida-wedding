@@ -117,7 +117,7 @@ function Envelope({ onOpen, closing }: { onOpen: () => void; closing: boolean })
           <Flowers left={flower2} right={flower2b} />
           <p className="text-xs font-semibold tracking-[0.4em] text-cocoa">TOGETHER WITH THEIR FAMILIES</p>
           <h1 className="my-6 font-script text-6xl gold-foil"> Mubarak &amp; Fida  </h1>
-          <p className="font-semibold tracking-[0.25em] text-cocoa"><p className="font-semibold tracking-[0.2em] text-cocoa">
+          <p className="font-semibold tracking-[0.25em] text-cocoa">
    20 December 2026
 </p></p>
           <Divider />
@@ -130,63 +130,97 @@ function Envelope({ onOpen, closing }: { onOpen: () => void; closing: boolean })
 }
 
 
+
 function Countdown() {
   const [now, setNow] = useState<number | null>(null);
 
   useEffect(() => {
     setNow(Date.now());
-    const t = setInterval(() => setNow(Date.now()), 1000);
-    return () => clearInterval(t);
+    const timer = setInterval(() => setNow(Date.now()), 1000);
+    return () => clearInterval(timer);
   }, []);
 
-  const d = Math.max(0, WEDDING.getTime() - (now ?? WEDDING.getTime()));
+  const remaining = Math.max(
+    0,
+    WEDDING.getTime() - (now ?? WEDDING.getTime())
+  );
 
   const parts = [
-    ["Days", Math.floor(d / 864e5)],
-    ["Hours", Math.floor(d / 36e5) % 24],
-    ["Minutes", Math.floor(d / 6e4) % 60],
-    ["Seconds", Math.floor(d / 1e3) % 60],
+    ["DAYS", Math.floor(remaining / 86400000)],
+    ["HOURS", Math.floor(remaining / 3600000) % 24],
+    ["MINUTES", Math.floor(remaining / 60000) % 60],
+    ["SECONDS", Math.floor(remaining / 1000) % 60],
   ] as const;
 
   return (
-    <div className="relative mx-auto max-w-3xl overflow-hidden rounded-[2rem] border border-gold royal-countdown px-5 py-10 sm:px-10 sm:py-14">
+    <div className="relative mx-auto max-w-3xl overflow-hidden border border-[#c9a45e] bg-[#173d32] px-5 py-12 shadow-[0_20px_50px_rgba(0,0,0,0.22)] sm:px-12 sm:py-16">
 
-      {/* Inner ornamental border */}
-      <div className="pointer-events-none absolute inset-3 rounded-[1.5rem] border border-gold/50" />
+      {/* Ornamental frame */}
+      <div className="pointer-events-none absolute inset-2 border border-[#d6b76f]/80" />
+      <div className="pointer-events-none absolute inset-[13px] border border-[#d6b76f]/35" />
+
       <div className="relative z-10">
 
-        <div className="mb-8 text-center">
-          <p className="font-script text-4xl gold-foil sm:text-5xl">
-            A Day to Remember
-          </p>
+        {/* Top ornament */}
+        <div className="mb-5 flex items-center justify-center gap-4">
+          <span className="h-px w-14 bg-[#d6b76f]" />
+          <span className="text-2xl text-[#e8ce91]">❖</span>
+          <span className="h-px w-14 bg-[#d6b76f]" />
+        </div>
+
+        <p className="text-center text-[10px] font-semibold tracking-[0.45em] text-[#e8ce91] sm:text-xs">
+          THE WEDDING COUNTDOWN
+        </p>
+
+        <h2 className="mt-4 text-center font-script text-5xl text-[#f0d9a1] sm:text-6xl">
+          Until Forever Begins
+        </h2>
+
+        <p className="mt-3 text-center text-xs tracking-[0.3em] text-[#e8ce91]">
+          MUBARAK & FIDA
+        </p>
+
+        {/* Decorative divider */}
+        <div className="mx-auto my-9 flex max-w-sm items-center gap-3">
+          <span className="h-px flex-1 bg-[#d6b76f]/60" />
+          <span className="text-[#e8ce91]">✦</span>
+          <span className="h-px flex-1 bg-[#d6b76f]/60" />
         </div>
 
         {/* Countdown numbers */}
-        <div className="grid grid-cols-4 gap-2 sm:gap-5">
-          {parts.map(([label, value]) => (
+        <div className="grid grid-cols-4">
+          {parts.map(([label, value], index) => (
             <div
               key={label}
-              className="relative rounded-xl border border-gold/70 royal-tile px-1 py-5 text-center sm:rounded-2xl sm:py-7"
+              className={`text-center ${
+                index !== 0
+                  ? "border-l border-[#d6b76f]/50"
+                  : ""
+              }`}
             >
-              <div className="absolute inset-1 rounded-lg border border-gold/35 sm:rounded-xl" />
-
-              <div className="relative font-serif text-3xl gold-foil tabular-nums sm:text-5xl">
-                {now === null ? "--" : String(value).padStart(2, "0")}
+              <div className="font-serif text-3xl font-medium tabular-nums text-[#f2dca7] sm:text-6xl">
+                {now === null
+                  ? "--"
+                  : String(value).padStart(2, "0")}
               </div>
 
-              <div className="relative mt-3 text-[8px] font-semibold tracking-[0.18em] text-champagne sm:text-xs sm:tracking-[0.25em]">
-                {label.toUpperCase()}
-              </div>
+              <p className="mt-3 text-[8px] font-semibold tracking-[0.16em] text-[#e8ce91] sm:text-xs sm:tracking-[0.3em]">
+                {label}
+              </p>
             </div>
           ))}
         </div>
 
         {/* Bottom ornament */}
-        <div className="mt-8 flex items-center justify-center gap-3">
-          <div className="h-px w-12 bg-gold/50" />
-          <span className="text-xl text-gold">✦</span>
-          <div className="h-px w-12 bg-gold/50" />
+        <div className="mt-9 flex items-center justify-center gap-4">
+          <span className="h-px w-14 bg-[#d6b76f]/60" />
+          <span className="text-xl text-[#e8ce91]">❖</span>
+          <span className="h-px w-14 bg-[#d6b76f]/60" />
         </div>
+
+        <p className="mt-4 text-center font-serif text-sm italic text-[#e8d9b8]">
+          A beautiful beginning, a lifetime of love.
+        </p>
 
       </div>
     </div>
