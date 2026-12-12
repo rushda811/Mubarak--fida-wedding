@@ -170,10 +170,10 @@ function Countdown() {
       {/* Decorative inner frame */}
       <div className="pointer-events-none absolute inset-2 rounded-[1.6rem] border border-[#e8d5a5]/50 sm:inset-3 sm:rounded-[2rem]" />
 
-      <div className="relative z-10">
-        <h2 className="mb-9 text-center font-script text-5xl text-[#f5e5bd] sm:text-6xl">
-          Until Forever Begins
-        </h2>
+<div className="relative z-10">
+  <h2 className="mb-9 text-center font-script text-5xl text-cocoa sm:text-6xl">
+    Until Forever Begins
+  </h2>
 
         {/* Countdown tiles */}
         <div className="grid grid-cols-4 gap-2 sm:gap-5">
