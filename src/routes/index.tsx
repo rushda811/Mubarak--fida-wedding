@@ -10,6 +10,7 @@ import envelopeBackground from "@/assets/envelope-background.webp";
 import envelopeCover from "@/assets/envelope-cover.webp";
 import stringDecoration from "@/assets/string-decoration.webp";
 import weddingPhoto from "@/assets/couple-photo.jpg";
+import venuePhoto from "@/assets/venue.webp";
 
 export const Route = createFileRoute("/")({
 head: () => ({
@@ -552,20 +553,16 @@ return (
       Kuttippala
     </p>
 
-    {/* Google Map */}
+    {/* Venue Image */}
     <div className="mt-8 overflow-hidden rounded-2xl border-2 border-gold shadow-lg">
-      <iframe
-        src="https://maps.google.com/maps?q=MM%20Palace%2C%20Kuttippala&t=&z=15&ie=UTF8&iwloc=&output=embed"
-        width="100%"
-        height="300"
-        style={{ border: 0 }}
-        loading="lazy"
-        allowFullScreen
-        referrerPolicy="no-referrer-when-downgrade"
-        title="MM Palace Kuttippala Google Map"
+      <img
+        src="/venue-image.jpg"
+        alt="M M Palace, Kuttippala"
+        className="h-64 w-full object-cover sm:h-80"
       />
     </div>
 
+    {/* Google Maps Button */}
     <a
       href={MAPS}
       target="_blank"
@@ -576,7 +573,6 @@ return (
     </a>
   </Card>
 </Section>
-
       <Section>
         <Card className="px-20 py-20 sm:px-28 sm:py-28">
           <Flowers left={flower2b} right={flower8} />
