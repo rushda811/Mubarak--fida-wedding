@@ -317,9 +317,12 @@ body { background: radial-gradient(120% 80% at 50% 0%, oklch(0.96 0.02 95), var(
 }
 
 .royal-countdown h2 {
-  color: #FFFAEF !important;
+  color: var(--cocoa) !important;
+  background: none !important;
+  background-image: none !important;
+  -webkit-text-fill-color: var(--cocoa) !important;
+  text-shadow: none !important;
 }
-
 .royal-countdown > div > p {
   color: #F8F0DF !important;
 }
