@@ -300,23 +300,27 @@ function Index() {
     const a = audio.current; if (!a) return;
     if (a.paused) { void a.play().then(() => setPlaying(true)).catch(() => {}); } else { a.pause(); setPlaying(false); }
   };
-  const openInvite = () => {
-  setOpen(true);
-  void celebrateOpening();
-
-  // Start music when the envelope is clicked
+const openInvite = () => {
   const a = audio.current;
+
+  setOpen(true);
+
   if (a) {
+    a.volume = 0.5;
+    a.currentTime = 0;
+
     void a.play()
       .then(() => setPlaying(true))
-      .catch(() => {});
+      .catch((error) => {
+        console.error("Wedding music could not start:", error);
+      });
   }
 
-  // Close the envelope after the animation
   setTimeout(() => {
     setGone(true);
   }, 1000);
 };
+
 return (
   <div>
     {!gone && (
