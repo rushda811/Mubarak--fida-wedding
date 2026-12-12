@@ -99,20 +99,22 @@ const Label = ({ children }: { children: ReactNode }) => (
 const Divider = () => <div className="mx-auto my-6 h-px w-24 bg-gold/60" />;
 function DateBlock({ time }: { time: string }) {
   return (
-    <div className="mt-4 flex items-center justify-center gap-5 text-cocoa">
-      <div className="text-right text-base tracking-[0.2em]">
+    <div className="mt-4 flex w-full items-center justify-center gap-2 text-cocoa sm:gap-5">
+
+      <div className="min-w-0 flex-1 text-right text-xs tracking-[0.12em] sm:text-base sm:tracking-[0.2em]">
         <div>AT {time}</div>
         <div>THURSDAY</div>
       </div>
 
-      <div className="border-x border-gold/60 px-5 font-serif text-5xl">
+      <div className="shrink-0 border-x border-gold/60 px-3 font-serif text-5xl sm:px-5">
         31
       </div>
 
-      <div className="text-left text-base tracking-[0.2em]">
+      <div className="min-w-0 flex-1 text-left text-xs tracking-[0.12em] sm:text-base sm:tracking-[0.2em]">
         <div>DECEMBER</div>
         <div>2026</div>
       </div>
+
     </div>
   );
 }
