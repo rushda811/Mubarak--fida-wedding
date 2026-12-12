@@ -556,7 +556,7 @@ return (
     {/* Venue Image */}
     <div className="mt-8 overflow-hidden rounded-2xl border-2 border-gold shadow-lg">
       <img
-        src="/venue-image.jpg"
+        src="/venue.webp"
         alt="M M Palace, Kuttippala"
         className="h-64 w-full object-cover sm:h-80"
       />
