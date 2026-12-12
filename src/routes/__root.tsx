@@ -81,10 +81,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Safvan & Minha — Wedding Invitation" },
+      { title: "Mubarak & Fida — Wedding Invitation" },
       { name: "description", content: "You are cordially invited to our wedding." },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Safvan & Minha — Wedding Invitation" },
+      { property: "og:title", content: "Mubarak & Fida — Wedding Invitation" },
       { property: "og:description", content: "You are cordially invited to our wedding." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
