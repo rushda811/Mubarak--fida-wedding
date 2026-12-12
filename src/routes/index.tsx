@@ -72,8 +72,7 @@ head: () => ({
   component: Index,
 });
 
-const WEDDING = new Date("2026-12-20T11:00:00");
-const MAPS = "https://maps.app.goo.gl/Tv9TN5FMH2zfWFrE9";
+const WEDDING = new Date("2026-12-31T11:00:00+05:30");const MAPS = "https://maps.app.goo.gl/Tv9TN5FMH2zfWFrE9";
 
 function Flowers({ left, right, faded }: { left: string; right: string; faded?: boolean }) {
   const o = faded ? "opacity-80" : "opacity-100";
@@ -98,13 +97,22 @@ const Label = ({ children }: { children: ReactNode }) => (
   <p className="mb-6 text-m font-semibold tracking-[0.4em] text-gold">{children}</p>
 );
 const Divider = () => <div className="mx-auto my-6 h-px w-24 bg-gold/60" />;
-
 function DateBlock({ time }: { time: string }) {
   return (
     <div className="mt-4 flex items-center justify-center gap-5 text-cocoa">
-      <div className="text-right text-base tracking-[0.2em]"><div>AT {time}</div><div>SUNDAY</div></div>
-      <div className="border-x border-gold/60 px-5 font-serif text-5xl">20</div>
-      <div className="text-left text-base tracking-[0.2em]"><div>DECEMBER</div><div>2026</div></div>
+      <div className="text-right text-base tracking-[0.2em]">
+        <div>AT {time}</div>
+        <div>THURSDAY</div>
+      </div>
+
+      <div className="border-x border-gold/60 px-5 font-serif text-5xl">
+        31
+      </div>
+
+      <div className="text-left text-base tracking-[0.2em]">
+        <div>DECEMBER</div>
+        <div>2026</div>
+      </div>
     </div>
   );
 }
@@ -121,7 +129,7 @@ function Envelope({ onOpen, closing }: { onOpen: () => void; closing: boolean })
   <span className="block my-2 text-3xl">&amp;</span>
   Fida
 </h1>          <p className="font-semibold tracking-[0.25em] text-cocoa">
-   20 December 2026
+   31 December 2026
 </p>
           <Divider />
           <p className="font-serif text-xl font-medium italic text-cocoa">Cordially Invites</p>
@@ -227,7 +235,7 @@ function Calendar() {
 
         {cells.map((c, i) => (
           <div key={i} className="relative flex h-10 items-center justify-center">
-            {c === 20 ? (
+          {c === 31 ? (
               <span className="relative flex h-10 w-10 items-center justify-center">
                 <svg
                   viewBox="0 0 24 24"
@@ -236,7 +244,7 @@ function Calendar() {
                   <path d="M12 21s-7.5-4.6-10-9.3C.4 8.4 2.3 4 6.4 4c2.4 0 4 1.4 5.6 3.3C13.6 5.4 15.2 4 17.6 4 21.7 4 23.6 8.4 22 11.7 19.5 16.4 12 21 12 21z" />
                 </svg>
                 <span className="relative -mt-1 font-semibold text-cream">
-                  20
+                  31
                 </span>
               </span>
             ) : (
@@ -393,8 +401,7 @@ return (
     Fida
   </h2>
   <p className="mt-5 text-xl font-bold tracking-[0.35em] text-cocoa sm:text-2xl">
-    20 · 12 · 2026
-  </p>
+31 · 12 · 2026  </p>
 </div>
   </div>
 </header>
@@ -438,16 +445,19 @@ className="font-arabic text-2xl font-bold leading-[2] text-[#B88632] sm:text-3xl
 
       {/* Bride */}
       <h3 className="mt-6 font-script text-4xl leading-tight text-cocoa sm:text-5xl md:text-6xl">
-        Fida
+        Mubarak
       </h3>
 
       <div className="mt-2 font-serif">
         <p className="text-m uppercase tracking-[0.2em] text-gold-deep">
-          Daughter of
+          Son of
         </p>
         <p className="mt-1 text-base sm:text-base">
-          Mujeeb & Riyasa
+          Musthafa & Nishath
         </p>
+          <p className="mt-2 text-base leading-relaxed text-cocoa">
+   Cholakkal kalengal ( h ) Cheriyamundam 
+  </p>
       </div>
 
       {/* Ampersand */}
@@ -457,16 +467,20 @@ className="font-arabic text-2xl font-bold leading-[2] text-[#B88632] sm:text-3xl
 
       {/* Groom */}
       <h3 className="font-script text-4xl leading-tight text-cocoa sm:text-5xl md:text-6xl">
-        Mubarak
+        Fida
       </h3>
 
       <div className="mt-2 font-serif">
         <p className="text-m uppercase tracking-[0.2em] text-gold-deep">
-          Son of
+         Daughter of
         </p>
         <p className="mt-1 text-base sm:text-base">
-          Moosakutty & Ummu Salma
+          Farook & Sakeena
         </p>
+             <p className="mt-2 text-base leading-relaxed text-cocoa">
+ KODASSERI (H)
+Kott Kakkadavu, Tirur 
+  </p>
       </div>
 
       <Divider />
@@ -478,11 +492,11 @@ className="font-arabic text-2xl font-bold leading-[2] text-[#B88632] sm:text-3xl
         </p>
 
         <p className="mt-4 font-serif text-2xl font-semibold tracking-wide text-cocoa sm:text-4xl">
-          M M Palace
+          Emerald palace
         </p>
 
         <p className="mt-2 text-base font-medium tracking-[0.15em] text-gold-deep sm:text-xl">
-          KUTTIPPALA
+          kurukkol kunnu, Puthananathani Rd
         </p>
 
         <DateBlock time="11:00 AM" />
