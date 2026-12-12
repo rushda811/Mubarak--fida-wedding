@@ -73,7 +73,6 @@ head: () => ({
 });
 
 const WEDDING = new Date("2026-12-31T11:00:00+05:30");const MAPS = "https://maps.app.goo.gl/2xdKCaMucqsvwuPA6";
-
 function Flowers({ left, right, faded }: { left: string; right: string; faded?: boolean }) {
   const o = faded ? "opacity-80" : "opacity-100";
   return (
@@ -296,10 +295,10 @@ function Section({ children }: { children: ReactNode }) {
   return <section ref={ref} className={`reveal relative px-8 py-14 sm:py-20 ${inView ? "in" : ""}`}>{children}</section>;
 }
 
-
 function Index() {
   const [open, setOpen] = useState(false);
   const [gone, setGone] = useState(false);
+  const [autoScroll, setAutoScroll] = useState(false);
   const audio = useRef<HTMLAudioElement>(null);
   const [playing, setPlaying] = useState(false);
   const ceremonyRef = useRef<HTMLDivElement>(null);
@@ -325,8 +324,60 @@ const openInvite = () => {
 
   setTimeout(() => {
     setGone(true);
+    setAutoScroll(true);
   }, 1000);
 };
+// Automatic scrolling after envelope opens
+useEffect(() => {
+  if (!autoScroll) return;
+
+  let animationFrame = 0;
+  let timer: number;
+  let lastTime = 0;
+  let stopped = false;
+
+  const stopScroll = () => {
+    stopped = true;
+    cancelAnimationFrame(animationFrame);
+    window.clearTimeout(timer);
+  };
+
+  const scroll = (time: number) => {
+    if (stopped) return;
+
+    if (!lastTime) lastTime = time;
+
+    const delta = time - lastTime;
+    lastTime = time;
+
+    window.scrollBy(0, (delta / 1000) * 60);
+
+    const maxScroll =
+      document.documentElement.scrollHeight - window.innerHeight;
+
+    if (window.scrollY >= maxScroll - 2) {
+      stopScroll();
+      return;
+    }
+
+    animationFrame = requestAnimationFrame(scroll);
+  };
+
+  timer = window.setTimeout(() => {
+    lastTime = 0;
+    animationFrame = requestAnimationFrame(scroll);
+  }, 1500);
+
+  window.addEventListener("wheel", stopScroll, { passive: true });
+  window.addEventListener("touchstart", stopScroll, { passive: true });
+
+  return () => {
+    stopScroll();
+    window.removeEventListener("wheel", stopScroll);
+    window.removeEventListener("touchstart", stopScroll);
+  };
+}, [autoScroll]);
+
 
 return (
   <div>
