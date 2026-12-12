@@ -395,11 +395,18 @@ return (
     </div>
 
 {/* Names below the envelope */}
-<div className="mt-16 text-center">
+<div className="relative z-10 mt-16 mx-auto w-fit px-10 py-6 text-center rounded-2xl
+  bg-[rgba(255,250,239,0.48)]
+  backdrop-blur-md
+  border border-[#D8B66E]/35
+  shadow-[0_8px_30px_rgba(40,30,20,0.10)]">
+
   <h1 className="font-script text-5xl text-[#713B55] sm:text-7xl">
     Mubarak
   </h1>
+
   <p className="my-2 font-script text-4xl text-[#713B55]">&amp;</p>
+
   <h2 className="font-script text-5xl text-[#713B55] sm:text-7xl">
     Fida
   </h2>
