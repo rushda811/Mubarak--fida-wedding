@@ -165,15 +165,20 @@ function Countdown() {
   ] as const;
 
   return (
-    <div className="royal-countdown relative mx-auto max-w-3xl overflow-hidden rounded-[2rem] border border-gold/70 px-5 py-12 sm:rounded-[2.5rem] sm:px-12 sm:py-16">
+    <div className="mx-auto max-w-3xl">
 
-      {/* Decorative inner frame */}
-      <div className="pointer-events-none absolute inset-2 rounded-[1.6rem] border border-[#e8d5a5]/50 sm:inset-3 sm:rounded-[2rem]" />
+      {/* Heading outside the countdown card */}
+      <h2 className="mb-8 text-center font-script text-5xl text-cocoa sm:text-6xl">
+        Until Forever Begins
+      </h2>
 
-<div className="relative z-10">
-<h2 className="mb-9 text-center font-script text-5xl text-cocoa sm:text-6xl">
-  Until Forever Begins
-</h2>
+      {/* Countdown card */}
+      <div className="royal-countdown relative overflow-hidden rounded-[2rem] border border-gold/70 px-5 py-12 sm:rounded-[2.5rem] sm:px-12 sm:py-16">
+
+        {/* Decorative inner frame */}
+        <div className="pointer-events-none absolute inset-2 rounded-[1.6rem] border border-[#e8d5a5]/50 sm:inset-3 sm:rounded-[2rem]" />
+
+        <div className="relative z-10">
         {/* Countdown tiles */}
         <div className="grid grid-cols-4 gap-2 sm:gap-5">
           {parts.map(([label, value]) => (
@@ -195,7 +200,8 @@ function Countdown() {
           A beautiful beginning, a lifetime of love.
         </p>
       </div>
-    </div>
+        </div>
+      </div>
   );
 }
 
