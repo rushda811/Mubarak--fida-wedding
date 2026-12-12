@@ -164,31 +164,9 @@ function Countdown() {
 
       <div className="relative z-10">
 
-        {/* Top ornament */}
-        <div className="mb-5 flex items-center justify-center gap-4">
-          <span className="h-px w-14 bg-[#d6b76f]" />
-          <span className="text-2xl text-[#e8ce91]">❖</span>
-          <span className="h-px w-14 bg-[#d6b76f]" />
-        </div>
-
-        <p className="text-center text-[10px] font-semibold tracking-[0.45em] text-[#e8ce91] sm:text-xs">
-          THE WEDDING COUNTDOWN
-        </p>
-
         <h2 className="mt-4 text-center font-script text-5xl text-[#f0d9a1] sm:text-6xl">
           Until Forever Begins
         </h2>
-
-        <p className="mt-3 text-center text-xs tracking-[0.3em] text-[#e8ce91]">
-          MUBARAK & FIDA
-        </p>
-
-        {/* Decorative divider */}
-        <div className="mx-auto my-9 flex max-w-sm items-center gap-3">
-          <span className="h-px flex-1 bg-[#d6b76f]/60" />
-          <span className="text-[#e8ce91]">✦</span>
-          <span className="h-px flex-1 bg-[#d6b76f]/60" />
-        </div>
 
         {/* Countdown numbers */}
         <div className="grid grid-cols-4">
