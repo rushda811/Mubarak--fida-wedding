@@ -116,8 +116,11 @@ function Envelope({ onOpen, closing }: { onOpen: () => void; closing: boolean })
         <Card className="opening-card py-16 transition-transform duration-500 group-hover:-translate-y-1">
           <Flowers left={flower2} right={flower2b} />
           <p className="text-xs font-semibold tracking-[0.4em] text-cocoa">TOGETHER WITH THEIR FAMILIES</p>
-          <h1 className="my-6 font-script text-6xl gold-foil"> Mubarak &amp; Fida  </h1>
-          <p className="font-semibold tracking-[0.25em] text-cocoa">
+<h1 className="my-6 font-script text-6xl gold-foil">
+  Mubarak
+  <span className="block my-2 text-3xl">&amp;</span>
+  Fida
+</h1>          <p className="font-semibold tracking-[0.25em] text-cocoa">
    20 December 2026
 </p>
           <Divider />
