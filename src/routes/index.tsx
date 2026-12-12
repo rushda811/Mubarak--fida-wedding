@@ -78,8 +78,8 @@ function Flowers({ left, right, faded }: { left: string; right: string; faded?: 
   const o = faded ? "opacity-80" : "opacity-100";
   return (
     <>
-      <img src={left} alt="" aria-hidden className={`pointer-events-none absolute -left-10 top-1/2 vivid-flower w-28 -translate-y-1/2 sway sm:-left-20 sm:w-44 ${o}`} />
-      <img src={right} alt="" aria-hidden className={`pointer-events-none absolute -right-10 top-1/2 vivid-flower w-28 -translate-y-1/2 -scale-x-100 sway sm:-right-20 sm:w-44 ${o}`} />
+      <img src={left} alt="" aria-hidden className={`pointer-events-none absolute -left-10 top-[58%] vivid-flower w-28 -translate-y-1/2 sway sm:-left-20 sm:w-44 ${o}`} />
+      <img src={right} alt="" aria-hidden className={`pointer-events-none absolute -right-10 top-[58%] vivid-flower w-28 -translate-y-1/2 -scale-x-100 sway sm:-right-20 sm:w-44 ${o}`} />
     </>
   );
 }
