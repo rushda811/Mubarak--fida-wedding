@@ -5,7 +5,7 @@ import castle from "@/assets/castle-background.webp";
 import flower2 from "@/assets/flower2-decoration.webp";
 import flower2b from "@/assets/flower-decoration.webp";
 import flower8 from "@/assets/flower8-decoration.webp";
-import song from "@/assets/wedding-song.mp3";
+import song from "@/assets/wedding-music.mp3";
 import envelopeBackground from "@/assets/envelope-background.webp";
 import envelopeCover from "@/assets/envelope-cover.webp";
 import stringDecoration from "@/assets/string-decoration.webp";
