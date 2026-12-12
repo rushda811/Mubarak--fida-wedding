@@ -350,9 +350,8 @@ body { background: radial-gradient(120% 80% at 50% 0%, oklch(0.96 0.02 95), var(
 }
 
 .royal-tile span:first-child {
-  color: #657B49 !important;
+  color: var(--cocoa) !important;
 }
-
 .royal-tile span:last-child {
   color: #8B7653 !important;
 }
