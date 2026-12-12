@@ -392,3 +392,26 @@ body { background: radial-gradient(120% 80% at 50% 0%, oklch(0.96 0.02 95), var(
 .royal-calendar .fill-mauve-heart + span {
   color: #FFFFFF !important;
 }
+
+html,
+body,
+#root {
+  background: transparent !important;
+}
+
+html,
+body {
+  overscroll-behavior-y: none;
+}
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
