@@ -463,7 +463,7 @@ className="font-arabic text-2xl font-bold leading-[2] text-[#B88632] sm:text-3xl
           Musthafa & Nishath
         </p>
           <p className="mt-2 text-base leading-relaxed text-cocoa">
-   Cholakkal kalengal ( h ) Cheriyamundam 
+   Cholakkal kalengal ( H ) Cheriyamundam 
   </p>
       </div>
 
