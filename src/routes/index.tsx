@@ -135,6 +135,7 @@ function Envelope({ onOpen, closing }: { onOpen: () => void; closing: boolean })
 
 
 
+
 function Countdown() {
   const [now, setNow] = useState<number | null>(null);
 
@@ -157,51 +158,52 @@ function Countdown() {
   ] as const;
 
   return (
-    <div className="relative mx-auto max-w-3xl overflow-hidden border border-[#c9a45e] bg-[#173d32] px-5 py-12 shadow-[0_20px_50px_rgba(0,0,0,0.22)] sm:px-12 sm:py-16">
+    <div className="royal-countdown relative mx-auto max-w-3xl overflow-hidden rounded-[2rem] border border-gold/70 px-5 py-12 sm:rounded-[2.5rem] sm:px-12 sm:py-16">
 
-      {/* Ornamental frame */}
-      <div className="pointer-events-none absolute inset-2 border border-[#d6b76f]/80" />
-      <div className="pointer-events-none absolute inset-[13px] border border-[#d6b76f]/35" />
+      {/* Decorative inner frame */}
+      <div className="pointer-events-none absolute inset-2 rounded-[1.6rem] border border-[#e8d5a5]/50 sm:inset-3 sm:rounded-[2rem]" />
 
       <div className="relative z-10">
 
-        <h2 className="mt-4 text-center font-script text-5xl text-[#f0d9a1] sm:text-6xl">
+        <p className="mb-3 text-center text-xs font-semibold tracking-[0.35em] text-[#e8d5a5]">
+          THE COUNTDOWN BEGINS
+        </p>
+
+        <h2 className="mb-9 text-center font-script text-5xl text-[#f5e5bd] sm:text-6xl">
           Until Forever Begins
         </h2>
 
-        {/* Countdown numbers */}
-        <div className="grid grid-cols-4">
-          {parts.map(([label, value], index) => (
+        {/* Countdown tiles */}
+        <div className="grid grid-cols-4 gap-2 sm:gap-5">
+          {parts.map(([label, value]) => (
             <div
               key={label}
-              className={`text-center ${
-                index !== 0
-                  ? "border-l border-[#d6b76f]/50"
-                  : ""
-              }`}
+              className="royal-tile flex min-w-0 flex-col items-center justify-center rounded-xl border border-gold/50 px-1 py-5 sm:rounded-2xl sm:py-7"
             >
-              <div className="font-serif text-3xl font-medium tabular-nums text-[#f2dca7] sm:text-6xl">
-                {now === null
-                  ? "--"
-                  : String(value).padStart(2, "0")}
-              </div>
+              <span className="font-serif text-3xl font-semibold tabular-nums text-[#f5e5bd] sm:text-5xl md:text-6xl">
+                {now === null ? "--" : String(value).padStart(2, "0")}
+              </span>
 
-              <p className="mt-3 text-[8px] font-semibold tracking-[0.16em] text-[#e8ce91] sm:text-xs sm:tracking-[0.3em]">
+              <span className="mt-3 text-[8px] font-bold tracking-[0.12em] text-[#e8d5a5] sm:text-xs sm:tracking-[0.2em]">
                 {label}
-              </p>
+              </span>
             </div>
           ))}
         </div>
 
-        {/* Bottom ornament */}
+        {/* Gold ornament */}
         <div className="mt-9 flex items-center justify-center gap-4">
-          <span className="h-px w-14 bg-[#d6b76f]/60" />
-          <span className="text-xl text-[#e8ce91]">❖</span>
-          <span className="h-px w-14 bg-[#d6b76f]/60" />
+          <span className="h-px w-14 bg-[#d8bd83]/70" />
+          <span className="text-xl text-[#e8d5a5]">❖</span>
+          <span className="h-px w-14 bg-[#d8bd83]/70" />
         </div>
 
-        <p className="mt-4 text-center font-serif text-sm italic text-[#e8d9b8]">
+        <p className="mt-5 text-center font-serif text-base italic text-[#f0e3c9] sm:text-lg">
           A beautiful beginning, a lifetime of love.
+        </p>
+
+        <p className="mt-4 text-center text-xs font-semibold tracking-[0.3em] text-[#e8d5a5]">
+          MUBARAK &amp; FIDA
         </p>
 
       </div>
