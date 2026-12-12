@@ -404,7 +404,7 @@ return (
 <div ref={ceremonyRef}>
   <Section>
     <Card>
-      <Flowers left={flower2} right={flower8} />
+     <Flowers left={flower2} right={flower2b} />
 
       {/* Heading */}
       <h2 className="mt-2 mb-6 font-script text-5xl text-cocoa sm:text-7xl">
