@@ -404,13 +404,9 @@ return (
   <h2 className="font-script text-5xl text-[#713B55] sm:text-7xl">
     Fida
   </h2>
-  <p className="mt-5 text-xl font-bold tracking-[0.35em] text-cocoa sm:text-2xl">
-31 · 12 · 2026  </p>
 </div>
   </div>
 </header>
-
-
 
 <div ref={ceremonyRef}>
   <Section>
