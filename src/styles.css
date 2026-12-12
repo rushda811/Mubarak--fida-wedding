@@ -386,13 +386,3 @@ body { background: radial-gradient(120% 80% at 50% 0%, oklch(0.96 0.02 95), var(
 .royal-calendar .fill-mauve-heart + span {
   color: #FFFFFF !important;
 }
-/* Force all invitation script headings to the same royal mauve */
-.invitation-page h2.font-script.text-cocoa,
-.invitation-page h2.text-cocoa {
-  color: oklch(0.34 0.085 345) !important;
-  -webkit-text-fill-color: oklch(0.34 0.085 345) !important;
-  background: none !important;
-  background-image: none !important;
-  -webkit-background-clip: border-box !important;
-  filter: none !important;
-}
