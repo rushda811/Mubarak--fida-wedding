@@ -164,11 +164,6 @@ function Countdown() {
       <div className="pointer-events-none absolute inset-2 rounded-[1.6rem] border border-[#e8d5a5]/50 sm:inset-3 sm:rounded-[2rem]" />
 
       <div className="relative z-10">
-
-        <p className="mb-3 text-center text-xs font-semibold tracking-[0.35em] text-[#e8d5a5]">
-          THE COUNTDOWN BEGINS
-        </p>
-
         <h2 className="mb-9 text-center font-script text-5xl text-[#f5e5bd] sm:text-6xl">
           Until Forever Begins
         </h2>
@@ -190,22 +185,9 @@ function Countdown() {
             </div>
           ))}
         </div>
-
-        {/* Gold ornament */}
-        <div className="mt-9 flex items-center justify-center gap-4">
-          <span className="h-px w-14 bg-[#d8bd83]/70" />
-          <span className="text-xl text-[#e8d5a5]">❖</span>
-          <span className="h-px w-14 bg-[#d8bd83]/70" />
-        </div>
-
         <p className="mt-5 text-center font-serif text-base italic text-[#f0e3c9] sm:text-lg">
           A beautiful beginning, a lifetime of love.
         </p>
-
-        <p className="mt-4 text-center text-xs font-semibold tracking-[0.3em] text-[#e8d5a5]">
-          MUBARAK &amp; FIDA
-        </p>
-
       </div>
     </div>
   );
