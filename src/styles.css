@@ -63,39 +63,39 @@
 
 :root {
   /* Royal Mauve & Olive Green Palette */
-  --opening-olive: oklch(0.39 0.055 122);       /* Deep Botanical Olive */
-  --opening-mauve: oklch(0.42 0.075 348);       /* Royal Imperial Mauve */
+  --opening-olive: oklch(0.30 0.05 122);       /* Deep Botanical Olive */
+  --opening-mauve: oklch(0.36 0.075 345);       /* Royal Imperial Mauve */
   --champagne: oklch(0.91 0.045 88);
-  --champagne-border: oklch(0.74 0.075 95);
+  --champagne-border: oklch(0.78 0.11 85);
 
-  --foil-shadow: oklch(0.58 0.08 82);
-  --foil-gold: oklch(0.82 0.095 88);
-  --foil-light: oklch(0.96 0.03 92);
-  --foil-dark-shadow: oklch(0.35 0.065 120);
-  --foil-dark-gold: oklch(0.50 0.08 118);
-  --foil-dark-light: oklch(0.68 0.085 110);
+  --foil-shadow: oklch(0.60 0.12 75);
+  --foil-gold: oklch(0.84 0.13 85);
+  --foil-light: oklch(0.98 0.05 95);
+  --foil-dark-shadow: oklch(0.42 0.09 70);
+  --foil-dark-gold: oklch(0.62 0.12 78);
+  --foil-dark-light: oklch(0.86 0.12 88);
 
   --gold-foil-gradient: linear-gradient(110deg, var(--foil-shadow) 0%, var(--foil-gold) 23%, var(--foil-light) 30%, var(--foil-gold) 37%, var(--foil-shadow) 60%, var(--foil-light) 70%, var(--foil-gold) 82%, var(--foil-shadow) 100%);
   --gold-accent-gradient: linear-gradient(110deg, var(--foil-dark-shadow) 0%, var(--foil-dark-gold) 23%, var(--foil-dark-light) 30%, var(--foil-dark-gold) 37%, var(--foil-dark-shadow) 60%, var(--foil-dark-light) 70%, var(--foil-dark-gold) 82%, var(--foil-dark-shadow) 100%);
 
-  --celebration-mauve: #7a4968;
-  --celebration-olive: #56623c;
-  --celebration-gold: #d5be8a;
-  --celebration-ivory: #f7f3ed;
+  --celebration-mauve: oklch(0.48 0.09 345);
+  --celebration-olive: oklch(0.45 0.07 122);
+  --celebration-gold: oklch(0.82 0.12 85);
+  --celebration-ivory: oklch(0.97 0.012 85);
   --radius: 0.625rem;
 
   /* Core Semantic Tokens mapped to your existing JSX classes */
-  --background: oklch(0.935 0.022 120);         /* Soft Sage-Olive Page Canvas */
+  --background: oklch(0.93 0.025 115);         /* Soft Sage-Olive Page Canvas */
   --foreground: oklch(0.28 0.045 348);          /* Deep Royal Plum-Mauve Text */
-  --cocoa: oklch(0.39 0.082 348);               /* Royal Mauve (Headings, Buttons, Heart, Music) */
-  --gold: oklch(0.47 0.068 122);                /* Rich Olive Green (Borders, Labels, Ampersands) */
-  --gold-deep: oklch(0.37 0.065 122);           /* Deep Forest Olive (Subheadings & Dates) */
-  --envelope: oklch(0.39 0.055 122);            /* Deep Olive Opening Backdrop */
-  --cream: oklch(0.978 0.012 85);               /* Warm Alabaster Ivory Card Surface */
-  --sand: oklch(0.925 0.026 120);               /* Muted Olive-Sage Tile Surface */
+  --cocoa: oklch(0.34 0.085 345);               /* Royal Mauve (Headings, Buttons, Heart, Music) */
+  --gold: oklch(0.66 0.11 80);                /* Rich Olive Green (Borders, Labels, Ampersands) */
+  --gold-deep: oklch(0.34 0.06 122);           /* Deep Forest Olive (Subheadings & Dates) */
+  --envelope: oklch(0.30 0.05 122);            /* Deep Olive Opening Backdrop */
+  --cream: oklch(0.975 0.018 85);               /* Warm Alabaster Ivory Card Surface */
+  --sand: oklch(0.955 0.02 75);               /* Muted Olive-Sage Tile Surface */
   --parchment: oklch(0.93 0.025 348);           /* Soft Mauve Blush Tint */
-  --countdown: oklch(0.955 0.016 115);          /* Pale Olive-Cream Countdown Surface */
-  --ornament: oklch(0.54 0.072 122);            /* Olive Botanical Accent */
+  --countdown: oklch(0.96 0.02 90);          /* Pale Olive-Cream Countdown Surface */
+  --ornament: oklch(0.45 0.07 122);            /* Olive Botanical Accent */
   --ink: oklch(0.29 0.042 348);                 /* Deep Mauve Body Ink */
   --photo: oklch(0.988 0.008 85);
 
@@ -263,3 +263,21 @@
   .reveal { opacity: 1; transform: none; filter: none; }
   .opening-card p, .opening-card h1, .gold-foil, .gold-accent { animation: none; background-position: 35% 50%; }
 }
+/* Royal finish: gold-foil names, velvet backdrop, gilded frames */
+body { background: radial-gradient(120% 80% at 50% 0%, oklch(0.96 0.02 95), var(--background) 55%, oklch(0.86 0.04 120)); background-attachment: fixed; }
+.gold-foil { --gold-foil-gradient: linear-gradient(110deg, var(--foil-dark-shadow) 0%, var(--foil-dark-gold) 18%, var(--foil-dark-light) 28%, var(--foil-light) 32%, var(--foil-dark-light) 36%, var(--foil-dark-gold) 50%, var(--foil-dark-shadow) 64%, var(--foil-dark-light) 76%, var(--foil-light) 80%, var(--foil-dark-gold) 88%, var(--foil-dark-shadow) 100%); filter: drop-shadow(0 1px 0 oklch(1 0 0 / 55%)) drop-shadow(0 4px 10px color-mix(in oklab, var(--foil-dark-shadow) 35%, transparent)); animation-duration: 5s; padding: 0 0.15em; }
+.opening-card .gold-foil, .opening-card p, .opening-card h1 { --gold-foil-gradient: linear-gradient(110deg, var(--foil-shadow) 0%, var(--foil-gold) 25%, var(--foil-light) 32%, var(--foil-gold) 40%, var(--foil-shadow) 62%, var(--foil-light) 72%, var(--foil-gold) 84%, var(--foil-shadow) 100%); filter: drop-shadow(0 2px 6px oklch(0 0 0 / 35%)); }
+.opening-screen, .bg-envelope { background: radial-gradient(90% 70% at 50% 40%, oklch(0.38 0.06 122), var(--opening-olive) 60%, oklch(0.22 0.04 122)) !important; }
+.opening-card { background: linear-gradient(160deg, oklch(0.42 0.08 345), var(--opening-mauve) 55%, oklch(0.28 0.07 345)) !important; border: 1.5px solid var(--champagne-border); box-shadow: 0 0 0 6px color-mix(in oklab, var(--champagne-border) 18%, transparent), 0 40px 80px -20px oklch(0 0 0 / 55%); }
+.invitation-panel, .calendar-panel, .countdown-panel { box-shadow: 0 0 0 1px color-mix(in oklab, var(--gold) 45%, transparent), 0 0 0 7px color-mix(in oklab, var(--cream) 70%, transparent), 0 0 0 8px color-mix(in oklab, var(--gold) 35%, transparent), 0 40px 70px -30px color-mix(in oklab, var(--cocoa) 45%, transparent); }
+.music-control { background: linear-gradient(145deg, oklch(0.44 0.09 345), var(--cocoa)); border-color: var(--gold); }
+.directions-control, a.bg-cocoa { background: linear-gradient(145deg, oklch(0.44 0.09 345), var(--cocoa)) !important; border-color: var(--gold) !important; }
+.rule-gold { background: linear-gradient(90deg, transparent, var(--gold), transparent); }
+
+/* Royal countdown & calendar */
+.royal-countdown { background: radial-gradient(120% 90% at 50% 0%, oklch(0.44 0.09 345), oklch(0.32 0.08 345) 60%, oklch(0.24 0.06 345)); box-shadow: 0 0 0 6px color-mix(in oklab, var(--gold) 22%, transparent), 0 40px 80px -30px oklch(0.2 0.06 345 / 70%); }
+.royal-tile { background: linear-gradient(160deg, oklch(0.40 0.06 122), oklch(0.28 0.05 122)); box-shadow: inset 0 1px 0 oklch(1 0 0 / 12%), 0 12px 24px -12px oklch(0 0 0 / 50%); }
+.royal-calendar { background: linear-gradient(165deg, oklch(0.38 0.06 122), oklch(0.26 0.05 122)); box-shadow: 0 0 0 6px color-mix(in oklab, var(--gold) 20%, transparent), 0 40px 70px -30px oklch(0.15 0.04 122 / 70%); }
+.text-champagne { color: var(--champagne); }
+.fill-mauve-heart { fill: oklch(0.52 0.11 345); filter: drop-shadow(0 0 6px oklch(0.85 0.12 85 / 60%)); }
+.vivid-flower { opacity: 1 !important; filter: saturate(1.25) contrast(1.08) drop-shadow(0 6px 10px oklch(0.3 0.05 345 / 25%)); }

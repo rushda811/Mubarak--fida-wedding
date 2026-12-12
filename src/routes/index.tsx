@@ -10,6 +10,7 @@ import envelopeBackground from "@/assets/envelope-background.webp";
 import envelopeCover from "@/assets/envelope-cover.webp";
 import stringDecoration from "@/assets/string-decoration.webp";
 import weddingPhoto from "@/assets/couple-photo.jpg";
+
 export const Route = createFileRoute("/")({
 head: () => ({
   meta: [
@@ -78,8 +79,8 @@ function Flowers({ left, right, faded }: { left: string; right: string; faded?: 
   const o = faded ? "opacity-80" : "opacity-100";
   return (
     <>
-      <img src={left} alt="" aria-hidden className={`pointer-events-none absolute -left-10 top-1/2 w-28 -translate-y-1/2 sway sm:-left-20 sm:w-44 ${o}`} />
-      <img src={right} alt="" aria-hidden className={`pointer-events-none absolute -right-10 top-1/2 w-28 -translate-y-1/2 -scale-x-100 sway sm:-right-20 sm:w-44 ${o}`} />
+      <img src={left} alt="" aria-hidden className={`pointer-events-none absolute -left-10 top-1/2 vivid-flower w-28 -translate-y-1/2 sway sm:-left-20 sm:w-44 ${o}`} />
+      <img src={right} alt="" aria-hidden className={`pointer-events-none absolute -right-10 top-1/2 vivid-flower w-28 -translate-y-1/2 -scale-x-100 sway sm:-right-20 sm:w-44 ${o}`} />
     </>
   );
 }
@@ -112,10 +113,10 @@ function Envelope({ onOpen, closing }: { onOpen: () => void; closing: boolean })
   return (
     <div className={`fixed inset-0 z-50 flex items-center justify-center bg-envelope px-6 ${closing ? "env-out" : ""}`}>
       <button onClick={onOpen} className="group relative w-full max-w-sm rise">
-        <Card className="!bg-cream py-16 transition-transform duration-500 group-hover:-translate-y-1">
+        <Card className="opening-card py-16 transition-transform duration-500 group-hover:-translate-y-1">
           <Flowers left={flower2} right={flower2b} />
           <p className="text-xs font-semibold tracking-[0.4em] text-cocoa">TOGETHER WITH THEIR FAMILIES</p>
-          <h1 className="my-6 font-script text-6xl text-cocoa"> Mubarak &amp; Fida  </h1>
+          <h1 className="my-6 font-script text-6xl gold-foil"> Mubarak &amp; Fida  </h1>
           <p className="font-semibold tracking-[0.25em] text-cocoa"><p className="font-semibold tracking-[0.2em] text-cocoa">
    20 December 2026
 </p></p>
@@ -148,14 +149,14 @@ function Countdown() {
   ] as const;
 
   return (
-    <div className="relative mx-auto max-w-3xl overflow-hidden rounded-[2rem] border border-[#B69A76]/60 bg-[#F3E9DC] px-5 py-10 shadow-[0_20px_50px_-20px_rgba(70,45,25,0.18)] sm:px-10 sm:py-14">
+    <div className="relative mx-auto max-w-3xl overflow-hidden rounded-[2rem] border border-gold royal-countdown px-5 py-10 sm:px-10 sm:py-14">
 
       {/* Inner ornamental border */}
-      <div className="pointer-events-none absolute inset-3 rounded-[1.5rem] border border-[#B69A76]/35" />
+      <div className="pointer-events-none absolute inset-3 rounded-[1.5rem] border border-gold/50" />
       <div className="relative z-10">
 
         <div className="mb-8 text-center">
-          <p className="font-script text-4xl text-[#554438] sm:text-5xl">
+          <p className="font-script text-4xl gold-foil sm:text-5xl">
             A Day to Remember
           </p>
         </div>
@@ -165,15 +166,15 @@ function Countdown() {
           {parts.map(([label, value]) => (
             <div
               key={label}
-              className="relative rounded-xl border border-[#B69A76]/55 bg-[#E9DCCB] px-1 py-5 text-center shadow-[0_8px_18px_-10px_rgba(50,30,15,0.2)] sm:rounded-2xl sm:py-7"
+              className="relative rounded-xl border border-gold/70 royal-tile px-1 py-5 text-center sm:rounded-2xl sm:py-7"
             >
-              <div className="absolute inset-1 rounded-lg border border-[#B69A76]/30 sm:rounded-xl" />
+              <div className="absolute inset-1 rounded-lg border border-gold/35 sm:rounded-xl" />
 
-              <div className="relative font-serif text-3xl text-[#554438] tabular-nums sm:text-5xl">
+              <div className="relative font-serif text-3xl gold-foil tabular-nums sm:text-5xl">
                 {now === null ? "--" : String(value).padStart(2, "0")}
               </div>
 
-              <div className="relative mt-3 text-[8px] font-semibold tracking-[0.18em] text-[#927653] sm:text-xs sm:tracking-[0.25em]">
+              <div className="relative mt-3 text-[8px] font-semibold tracking-[0.18em] text-champagne sm:text-xs sm:tracking-[0.25em]">
                 {label.toUpperCase()}
               </div>
             </div>
@@ -182,9 +183,9 @@ function Countdown() {
 
         {/* Bottom ornament */}
         <div className="mt-8 flex items-center justify-center gap-3">
-          <div className="h-px w-12 bg-[#B69A76]/50" />
-          <span className="text-xl text-[#A88B68]">✦</span>
-          <div className="h-px w-12 bg-[#B69A76]/50" />
+          <div className="h-px w-12 bg-gold/50" />
+          <span className="text-xl text-gold">✦</span>
+          <div className="h-px w-12 bg-gold/50" />
         </div>
 
       </div>
@@ -201,7 +202,7 @@ function Calendar() {
   ];
 
   return (
-    <div className="relative mx-auto max-w-md rounded-[2rem] border border-gold/50 bg-cream px-6 py-10 text-center shadow-lg">
+    <div className="relative mx-auto max-w-md rounded-[2rem] border border-gold royal-calendar px-6 py-10 text-center">
       <img
         src={flower2}
         alt=""
@@ -215,12 +216,12 @@ function Calendar() {
         className="pointer-events-none absolute -bottom-14 -right-12 w-28 sway sm:-right-20 sm:w-40"
       />
 
-      <p className="font-script text-4xl text-cocoa">December</p>
-      <p className="mb-6 tracking-[0.4em] text-gold">2026</p>
+      <p className="font-script text-5xl gold-foil">December</p>
+      <p className="mb-6 tracking-[0.4em] text-champagne">2026</p>
 
-      <div className="grid grid-cols-7 gap-y-3 text-base text-cocoa">
+      <div className="grid grid-cols-7 gap-y-3 text-base text-cream">
         {["S", "M", "T", "W", "T", "F", "S"].map((d, i) => (
-          <div key={i} className="text-sm font-semibold text-gold">
+          <div key={i} className="text-sm font-semibold text-champagne">
             {d}
           </div>
         ))}
@@ -231,7 +232,7 @@ function Calendar() {
               <span className="relative flex h-10 w-10 items-center justify-center">
                 <svg
                   viewBox="0 0 24 24"
-                  className="absolute inset-0 h-full w-full fill-cocoa"
+                  className="absolute inset-0 h-full w-full fill-mauve-heart"
                 >
                   <path d="M12 21s-7.5-4.6-10-9.3C.4 8.4 2.3 4 6.4 4c2.4 0 4 1.4 5.6 3.3C13.6 5.4 15.2 4 17.6 4 21.7 4 23.6 8.4 22 11.7 19.5 16.4 12 21 12 21z" />
                 </svg>
@@ -294,6 +295,7 @@ function Index() {
   };
   const openInvite = () => {
   setOpen(true);
+  void celebrateOpening();
 
   // Start music when the envelope is clicked
   const a = audio.current;
@@ -320,7 +322,7 @@ return (
 
   {/* Background */}
   <div
-    className="absolute inset-0 bg-cover bg-bottom opacity-30"
+    className="absolute inset-0 bg-cover bg-bottom opacity-60"
     style={{ backgroundImage: `url(${castle})` }}
   />
 
@@ -384,14 +386,14 @@ return (
 
     {/* Names below the envelope */}
     <div className="mt-16 text-center">
-      <h1 className="font-script text-5xl text-cocoa sm:text-7xl">
+      <h1 className="font-script text-5xl gold-foil sm:text-7xl">
           Mubarak
       </h1>
-      <p className="my-2 font-script text-4xl text-gold">&amp;</p>
-      <h2 className="font-script text-5xl text-cocoa sm:text-7xl">
+      <p className="my-2 font-script text-4xl gold-foil">&amp;</p>
+      <h2 className="font-script text-5xl gold-foil sm:text-7xl">
         Fida  
       </h2>
-<p className="mt-5 text-xl font-bold tracking-[0.35em] text-[#554438] sm:text-2xl">
+<p className="mt-5 text-xl font-bold tracking-[0.35em] text-cocoa sm:text-2xl">
   20 · 12 · 2026
 </p>
     </div>
@@ -409,7 +411,7 @@ return (
     </h2>
 
     {/* Parents */}
-    <div className="grid grid-cols-2 gap-3 text-sm font-semibold leading-relaxed text-[#554438] sm:gap-4 sm:text-lg">
+    <div className="grid grid-cols-2 gap-3 text-sm font-semibold leading-relaxed text-cocoa sm:gap-4 sm:text-lg">
       <p>
         Mr. &amp; Mrs.<br />
         Moosakutty<br />
@@ -423,7 +425,7 @@ return (
     </div>
 
     {/* Wedding message */}
-    <p className="mt-6 text-base font-medium italic leading-relaxed text-[#554438] sm:mt-10 sm:text-xl">
+    <p className="mt-6 text-base font-medium italic leading-relaxed text-cocoa sm:mt-10 sm:text-xl">
       Bismillah. A beautiful beginning, a blessed union
       <br />
       and a lifetime of love, Insha'Allah.
@@ -431,13 +433,13 @@ return (
 
     {/* Couple names */}
     <div className="mt-5 sm:mt-8">
-      <p className="font-script text-5xl text-cocoa sm:text-7xl">
+      <p className="font-script text-5xl gold-foil sm:text-7xl">
           Mubarak
       </p>
-      <p className="my-1 font-script text-3xl text-[#A88B68] sm:text-4xl">
+      <p className="my-1 font-script text-3xl gold-foil sm:text-4xl">
         &amp;
       </p>
-      <p className="font-script text-5xl text-cocoa sm:text-7xl">
+      <p className="font-script text-5xl gold-foil sm:text-7xl">
         Fida  
       </p>
     </div>
@@ -446,17 +448,17 @@ return (
 
     {/* Venue and ceremony */}
     <div className="mt-5 text-center sm:mt-6">
-      <p className="font-serif text-xs font-semibold tracking-[0.35em] text-[#927653] sm:text-base sm:tracking-[0.4em]">
+      <p className="font-serif text-xs font-semibold tracking-[0.35em] text-gold-deep sm:text-base sm:tracking-[0.4em]">
         WEDDING CEREMONY
       </p>
 
-      <div className="mx-auto my-3 h-px w-16 bg-[#B69A76] sm:my-4 sm:w-20" />
+      <div className="mx-auto my-3 h-px w-16 bg-gold sm:my-4 sm:w-20" />
 
-      <p className="font-serif text-2xl font-semibold tracking-wide text-[#554438] sm:text-4xl">
+      <p className="font-serif text-2xl font-semibold tracking-wide text-cocoa sm:text-4xl">
         M M Palace
       </p>
 
-      <p className="mt-1 text-base font-medium tracking-[0.15em] text-[#927653] sm:mt-2 sm:text-xl sm:tracking-[0.18em]">
+      <p className="mt-1 text-base font-medium tracking-[0.15em] text-gold-deep sm:mt-2 sm:text-xl sm:tracking-[0.18em]">
         KUTTIPPALA
       </p>
 
@@ -487,12 +489,12 @@ return (
       M M Palace
     </p>
 
-    <p className="mt-2 text-lg font-semibold tracking-[0.2em] text-[#554438]">
+    <p className="mt-2 text-lg font-semibold tracking-[0.2em] text-cocoa">
       Kuttippala
     </p>
 
     {/* Google Map */}
-    <div className="mt-8 overflow-hidden rounded-2xl border-2 border-[#B69A76] shadow-lg">
+    <div className="mt-8 overflow-hidden rounded-2xl border-2 border-gold shadow-lg">
       <iframe
         src="https://maps.google.com/maps?q=MM%20Palace%2C%20Kuttippala&t=&z=15&ie=UTF8&iwloc=&output=embed"
         width="100%"
@@ -509,7 +511,7 @@ return (
       href={MAPS}
       target="_blank"
       rel="noopener noreferrer"
-      className="mt-6 inline-flex items-center gap-3 rounded-full border border-[#B69A76] bg-[#554438] px-9 py-4 text-sm font-bold tracking-[0.2em] text-[#F3E9DC] shadow-lg transition hover:scale-105"
+      className="mt-6 inline-flex items-center gap-3 rounded-full border border-gold bg-cocoa px-9 py-4 text-sm font-bold tracking-[0.2em] text-cream shadow-lg transition hover:scale-105"
     >
       OPEN IN GOOGLE MAPS
     </a>
@@ -517,8 +519,8 @@ return (
 </Section>
 
       <Section>
-        <Card className="py-20 sm:py-28">
-          <Flowers left={flower2b} right={flower8} faded />
+        <Card className="px-20 py-20 sm:px-28 sm:py-28">
+          <Flowers left={flower2b} right={flower8} />
           <p className="font-arabic text-2xl leading-loose text-cocoa sm:text-3xl" dir="rtl">
             بَارَكَ اللهُ لَكُماَ وَبَارَكَ عَلَيْكُماَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ
           </p>
@@ -542,7 +544,7 @@ return (
           </span>
 
           <span
-            className="mt-3 font-script text-5xl leading-[1.15] text-gold sm:text-6xl"
+            className="mt-3 font-script text-5xl leading-[1.15] gold-foil sm:text-6xl"
             style={{
               animation: "gold-sheen 9s ease-in-out infinite",
             }}
@@ -561,3 +563,5 @@ return (
     </div>
   );
 }
+
+
