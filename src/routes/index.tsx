@@ -11,7 +11,6 @@ import envelopeCover from "@/assets/envelope-cover.webp";
 import stringDecoration from "@/assets/string-decoration.webp";
 import weddingPhoto from "@/assets/couple-photo.jpg";
 import venuePhoto from "@/assets/venue.webp";
-
 export const Route = createFileRoute("/")({
 head: () => ({
   meta: [
@@ -412,24 +411,6 @@ return (
         Ceremony Info
       </h2>
 
-      {/* Parents */}
-      <div className="grid grid-cols-2 gap-3 font-serif text-sm leading-relaxed text-cocoa sm:gap-4 sm:text-base">
-        <div>
-          <p className="text-xs font-semibold uppercase tracking-[0.15em] text-gold-deep">
-            Groom's Parents
-          </p>
-          <p className="mt-2">Moosakutty</p>
-          <p>Ummu Salma</p>
-        </div>
-
-        <div>
-          <p className="text-xs font-semibold uppercase tracking-[0.15em] text-gold-deep">
-            Bride's Parents
-          </p>
-          <p className="mt-2">Mujeeb</p>
-          <p>Riyasa</p>
-        </div>
-      </div>
 
       {/* Islamic Quote */}
       <div className="mx-auto mt-10 max-w-lg px-2 sm:mt-12">
@@ -536,14 +517,14 @@ className="font-arabic text-2xl font-bold leading-[2] text-[#B88632] sm:text-3xl
       Kuttippala
     </p>
 
-    {/* Venue Image */}
-    <div className="mt-8 overflow-hidden rounded-2xl border-2 border-gold shadow-lg">
-      <img
-        src="/venue.webp"
-        alt="M M Palace, Kuttippala"
-        className="h-64 w-full object-cover sm:h-80"
-      />
-    </div>
+{/* Venue Image */}
+<div className="mt-8 overflow-hidden rounded-2xl border-2 border-gold shadow-lg">
+  <img
+    src={venuePhoto}
+    alt="M M Palace, Kuttippala"
+    className="h-64 w-full object-cover sm:h-80"
+  />
+</div>
 
     {/* Google Maps Button */}
     <a
