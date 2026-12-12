@@ -309,11 +309,13 @@ body { background: radial-gradient(120% 80% at 50% 0%, oklch(0.96 0.02 95), var(
     #758B54 100%
   ) !important;
 
-  border-color: #DCC18B !important;
+  border: 2px solid #D8B66E !important;
 
   box-shadow:
-    0 0 0 5px rgba(182, 155, 103, 0.15),
-    0 25px 50px -25px rgba(55, 70, 35, 0.35);
+    0 0 0 2px #F5E5BD,
+    0 0 0 4px #B9914F,
+    0 0 0 7px rgba(185, 145, 79, 0.18),
+    0 25px 50px -25px rgba(55, 70, 35, 0.4);
 }
 
 .royal-countdown h2 {
@@ -328,9 +330,9 @@ body { background: radial-gradient(120% 80% at 50% 0%, oklch(0.96 0.02 95), var(
 }
 
 .royal-countdown > div > .pointer-events-none {
-  border-color: rgba(255, 246, 222, 0.45);
+  border: 1.5px solid #E8D09A !important;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.18);
 }
-
 /* Countdown number tiles */
 
 .royal-tile {
