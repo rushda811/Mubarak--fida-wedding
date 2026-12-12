@@ -384,19 +384,19 @@ return (
 
     </div>
 
-    {/* Names below the envelope */}
-    <div className="mt-16 text-center">
-      <h1 className="font-script text-5xl gold-foil sm:text-7xl">
-          Mubarak
-      </h1>
-      <p className="my-2 font-script text-4xl gold-foil">&amp;</p>
-      <h2 className="font-script text-5xl gold-foil sm:text-7xl">
-        Fida  
-      </h2>
-<p className="mt-5 text-xl font-bold tracking-[0.35em] text-cocoa sm:text-2xl">
-  20 · 12 · 2026
-</p>
-    </div>
+{/* Names below the envelope */}
+<div className="mt-16 text-center">
+  <h1 className="font-script text-5xl text-[#B88632] sm:text-7xl">
+    Mubarak
+  </h1>
+  <p className="my-2 font-script text-4xl text-[#B88632]">&amp;</p>
+  <h2 className="font-script text-5xl text-[#B88632] sm:text-7xl">
+    Fida
+  </h2>
+  <p className="mt-5 text-xl font-bold tracking-[0.35em] text-cocoa sm:text-2xl">
+    20 · 12 · 2026
+  </p>
+</div>
   </div>
 </header>
 
