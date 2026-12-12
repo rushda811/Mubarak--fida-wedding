@@ -395,11 +395,11 @@ return (
     </div>
 
 {/* Names below the envelope */}
-<div className="relative z-10 mt-16 mx-auto w-fit px-10 py-6 text-center rounded-2xl
-  bg-[rgba(255,250,239,0.48)]
-  backdrop-blur-md
-  border border-[#D8B66E]/35
-  shadow-[0_8px_30px_rgba(40,30,20,0.10)]">
+<div className="relative z-10 mt-16 mx-auto w-fit px-10 py-6 text-center
+  before:absolute before:inset-0 before:-z-10
+  before:rounded-full
+  before:bg-[rgba(255,250,239,0.55)]
+  before:blur-2xl">
 
   <h1 className="font-script text-5xl text-[#713B55] sm:text-7xl">
     Mubarak

@@ -393,15 +393,24 @@ body { background: radial-gradient(120% 80% at 50% 0%, oklch(0.96 0.02 95), var(
   color: #FFFFFF !important;
 }
 
-html,
-body,
-#root {
-  background: transparent !important;
+html {
+  background: var(--background);
+  overscroll-behavior-y: none;
 }
 
-html,
 body {
+  background: radial-gradient(
+    120% 80% at 50% 0%,
+    oklch(0.96 0.02 95),
+    var(--background) 55%,
+    oklch(0.86 0.04 120)
+  );
+  background-attachment: fixed;
   overscroll-behavior-y: none;
+}
+
+#root {
+  background: transparent;
 }
 html,
 body {
