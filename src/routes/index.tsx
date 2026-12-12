@@ -119,7 +119,7 @@ function Envelope({ onOpen, closing }: { onOpen: () => void; closing: boolean })
           <h1 className="my-6 font-script text-6xl gold-foil"> Mubarak &amp; Fida  </h1>
           <p className="font-semibold tracking-[0.25em] text-cocoa">
    20 December 2026
-</p></p>
+</p>
           <Divider />
           <p className="font-serif text-xl font-medium italic text-cocoa">Cordially Invites</p>
           <p className="mt-8 animate-pulse text-sm font-semibold tracking-[0.3em] text-cocoa">TAP TO OPEN</p>
@@ -435,74 +435,118 @@ return (
 </header>
 
 
+
 <div ref={ceremonyRef}>
   <Section>
     <Card>
       <Flowers left={flower2} right={flower8} />
 
-    <h2 className="mt-2 mb-5 font-script text-5xl text-cocoa sm:mb-8 sm:text-7xl">
-      Ceremony Info
-    </h2>
+      {/* Heading */}
+      <h2 className="mt-2 mb-6 font-script text-5xl text-cocoa sm:text-7xl">
+        Ceremony Info
+      </h2>
 
-    {/* Parents */}
-    <div className="grid grid-cols-2 gap-3 text-sm font-semibold leading-relaxed text-cocoa sm:gap-4 sm:text-lg">
-      <p>
-        Mr. &amp; Mrs.<br />
-        Moosakutty<br />
-        Ummu Salma
-      </p>
-      <p>
-        Mr. &amp; Mrs.<br />
-        Mujeeb<br />
-        Riyasa
-      </p>
-    </div>
+      {/* Parents */}
+      <div className="grid grid-cols-2 gap-3 font-serif text-sm leading-relaxed text-cocoa sm:gap-4 sm:text-base">
+        <div>
+          <p className="text-xs font-semibold uppercase tracking-[0.15em] text-gold-deep">
+            Groom's Parents
+          </p>
+          <p className="mt-2">Moosakutty</p>
+          <p>Ummu Salma</p>
+        </div>
 
-    {/* Wedding message */}
-    <p className="mt-6 text-base font-medium italic leading-relaxed text-cocoa sm:mt-10 sm:text-xl">
-      Bismillah. A beautiful beginning, a blessed union
-      <br />
-      and a lifetime of love, Insha'Allah.
-    </p>
+        <div>
+          <p className="text-xs font-semibold uppercase tracking-[0.15em] text-gold-deep">
+            Bride's Parents
+          </p>
+          <p className="mt-2">Mujeeb</p>
+          <p>Riyasa</p>
+        </div>
+      </div>
 
-    {/* Couple names */}
-    <div className="mt-5 sm:mt-8">
-      <p className="font-script text-5xl gold-foil sm:text-7xl">
-          Mubarak
+      {/* Islamic Quote */}
+      <div className="mx-auto mt-10 max-w-lg px-2 sm:mt-12">
+        <p
+          className="font-serif text-2xl leading-[2] text-gold-deep sm:text-3xl sm:leading-[2.1]"
+          dir="rtl"
+        >
+          وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ
+          أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا
+        </p>
+
+        <p className="mt-5 font-serif text-base italic leading-relaxed text-cocoa sm:text-lg">
+          “And among His signs is that He created for you spouses
+          from among yourselves so that you may find comfort in them.”
+        </p>
+      </div>
+
+      <Divider />
+
+      {/* Wedding Announcement */}
+      <p className="mt-6 font-script text-2xl leading-snug text-gold-deep sm:mt-8 sm:text-3xl">
+        With hearts full of happiness
+        <br />
+        we announce our wedding
       </p>
-      <p className="my-1 font-script text-3xl gold-foil sm:text-4xl">
+
+      {/* Bride */}
+      <h3 className="mt-6 font-script text-4xl leading-tight text-cocoa sm:text-5xl md:text-6xl">
+        Fida
+      </h3>
+
+      <div className="mt-2 font-serif">
+        <p className="text-xs uppercase tracking-[0.2em] text-gold-deep">
+          Daughter of
+        </p>
+        <p className="mt-1 text-sm sm:text-base">
+          Mujeeb & Riyasa
+        </p>
+      </div>
+
+      {/* Ampersand */}
+      <p className="mb-3 mt-6 font-script text-3xl leading-none text-gold-deep sm:text-4xl">
         &amp;
       </p>
-      <p className="font-script text-5xl gold-foil sm:text-7xl">
-        Fida  
-      </p>
-    </div>
 
-    <Divider />
+      {/* Groom */}
+      <h3 className="font-script text-4xl leading-tight text-cocoa sm:text-5xl md:text-6xl">
+        Mubarak
+      </h3>
 
-    {/* Venue and ceremony */}
-    <div className="mt-5 text-center sm:mt-6">
-      <p className="font-serif text-xs font-semibold tracking-[0.35em] text-gold-deep sm:text-base sm:tracking-[0.4em]">
-        WEDDING CEREMONY
-      </p>
+      <div className="mt-2 font-serif">
+        <p className="text-xs uppercase tracking-[0.2em] text-gold-deep">
+          Son of
+        </p>
+        <p className="mt-1 text-sm sm:text-base">
+          Moosakutty & Ummu Salma
+        </p>
+      </div>
 
-      <div className="mx-auto my-3 h-px w-16 bg-gold sm:my-4 sm:w-20" />
+      <Divider />
 
-      <p className="font-serif text-2xl font-semibold tracking-wide text-cocoa sm:text-4xl">
-        M M Palace
-      </p>
+      {/* Venue and Date */}
+      <div className="mt-6 text-center">
+        <p className="font-serif text-xs font-semibold tracking-[0.35em] text-gold-deep sm:text-base">
+          WEDDING CEREMONY
+        </p>
 
-      <p className="mt-1 text-base font-medium tracking-[0.15em] text-gold-deep sm:mt-2 sm:text-xl sm:tracking-[0.18em]">
-        KUTTIPPALA
-      </p>
+        <p className="mt-4 font-serif text-2xl font-semibold tracking-wide text-cocoa sm:text-4xl">
+          M M Palace
+        </p>
 
-      <DateBlock time="11:00 AM" />
-    </div>
+        <p className="mt-2 text-base font-medium tracking-[0.15em] text-gold-deep sm:text-xl">
+          KUTTIPPALA
+        </p>
 
-    <Divider />
-  </Card>
-</Section>
+        <DateBlock time="11:00 AM" />
+      </div>
+
+      <Divider />
+    </Card>
+  </Section>
 </div>
+
       <Section>
         <div className="mx-auto max-w-2xl text-center">
           <Countdown />
