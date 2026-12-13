@@ -590,11 +590,11 @@ Kott Kakkadavu, Tirur
     <Label>WEDDING RECEPTION VENUE</Label>
 
     <p className="font-script text-5xl text-cocoa sm:text-6xl">
-      M M Palace
+      Emerald Palace
     </p>
 
     <p className="mt-2 text-lg font-semibold tracking-[0.2em] text-cocoa">
-      Kuttippala
+      Kurukkol Kunnu
     </p>
 
 {/* Venue Image */}
